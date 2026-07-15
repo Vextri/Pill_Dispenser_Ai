@@ -1,0 +1,17 @@
+# Core ML framework — TF 2.21 supports Python 3.13, ships MobileNetV3, TFLite, and Keras 3
+tensorflow==2.21.0
+
+# Computer vision: frame capture, image I/O, drawing, morphological ops
+opencv-python>=4.9.0.80
+
+# Numerical computing (TF 2.21 is compatible with numpy 1.x and 2.x)
+numpy>=1.26.4
+
+# Image I/O + synthetic demo-data generation (PIL)
+Pillow>=10.0.0
+
+# Progress bars for dataset prep and training loops
+tqdm>=4.65.0
+
+# HTTP requests for dataset download
+requests>=2.31.0

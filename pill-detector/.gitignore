@@ -1,0 +1,43 @@
+# ── Python cache ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.env
+venv/
+env/
+.venv/
+
+# ── Training data images (large binary files) ────────────────────────────────
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.JPEG
+data/**/*.PNG
+
+# ── Raw downloaded dataset ───────────────────────────────────────────────────
+raw/
+
+# ── Trained models ───────────────────────────────────────────────────────────
+models/*.h5
+models/*.tflite
+models/*.pb
+
+# ── SQLite prediction log ────────────────────────────────────────────────────
+predictions.db
+
+# ── Captured reference background ────────────────────────────────────────────
+reference_bg.jpg
+
+# ── Saved annotated frames ───────────────────────────────────────────────────
+frame_*.jpg
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
