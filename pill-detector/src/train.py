@@ -203,11 +203,21 @@ def make_datasets(data_dir: str = DATA_DIR):
         validation_split=VALIDATION_SPLIT,
     )
 
+    # NOTE: `shuffle` here controls two things at once inside Keras --
+    # (1) per-epoch batch order, AND (2) whether the file list is globally
+    # shuffled *before* validation_split is applied. Passing shuffle=False
+    # for the validation call (as earlier versions of this function did)
+    # disables (2) as well, so the split is taken from the unshuffled,
+    # class-grouped file list -- with class_names in the fixed CLASS_LABELS
+    # order, the last 20% then lands entirely inside the last class
+    # ("unknown"), leaving zero validation samples for every known class.
+    # Both calls must shuffle with the same seed so they compute the same
+    # global order and therefore a consistent, class-stratified split.
     train_ds = tf.keras.utils.image_dataset_from_directory(
         **common_kwargs, subset="training",  shuffle=True,
     )
     val_ds = tf.keras.utils.image_dataset_from_directory(
-        **common_kwargs, subset="validation", shuffle=False,
+        **common_kwargs, subset="validation", shuffle=True,
     )
 
     # Augmentation layers (applied only during training)

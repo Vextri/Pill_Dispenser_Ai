@@ -90,7 +90,11 @@ IMAGES_PER_UNKNOWN_CLASS = 400   # images to use for the "unknown" negative clas
 # Keys must match CLASS_LABELS (excluding "unknown").
 # Values are lists so multiple synonyms in the metadata are accepted.
 CLASS_SHAPE_COLOR = {
-    "capsule_red": {"shape": ["CAPSULE"],       "color": ["RED", "MAROON", "SCARLET"]},
+    # "RED, WHITE" (two-tone) is included alongside pure "RED" because the
+    # real NIH/NLM dataset has very few pure-red capsules (~18 records) but
+    # many more red/white two-tone capsules (~15 more) -- broadening the
+    # match keeps capsule_red from being starved of training images.
+    "capsule_red": {"shape": ["CAPSULE"],       "color": ["RED", "MAROON", "SCARLET", "RED, WHITE"]},
     "oval_orange": {"shape": ["OVAL"],           "color": ["ORANGE", "PEACH"]},
     "round_white": {"shape": ["ROUND", "CIRCLE"], "color": ["WHITE"]},
 }
