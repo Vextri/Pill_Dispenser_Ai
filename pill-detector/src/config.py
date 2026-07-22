@@ -27,8 +27,23 @@ REFERENCE_IMAGE_PATH = os.path.join(ROOT_DIR, "reference_bg.jpg")
 # Must match the subfolder names under data/ exactly.
 # "unknown" must remain the last entry; its index matches the model output.
 # To add a new class: add a folder under data/, add the name here, retrain.
+#
+# v2: switched from broad shape/color categories to specific medications
+# (identified by RxCUI in the NIH/NLM C3PI reference set -- see
+# CLASS_SHAPE_COLOR below). Chosen for maximum visual separability given how
+# few real reference photos exist per medication (2 photos/product in this
+# dataset release): 4 distinct shapes, and the 3 ovals are disambiguated by
+# 3 different colors.
 # ---------------------------------------------------------------------------
-CLASS_LABELS  = ["capsule_red", "oval_orange", "round_white", "unknown"]
+CLASS_LABELS  = [
+    "indomethacin_25mg",
+    "amlodipine_5mg",
+    "hydrochlorothiazide_50mg",
+    "pantoprazole_40mg",
+    "naproxen_500mg",
+    "clopidogrel_75mg",
+    "unknown",
+]
 NUM_CLASSES   = len(CLASS_LABELS)
 UNKNOWN_LABEL = "unknown"
 
@@ -50,7 +65,8 @@ CONFIDENCE_THRESHOLD = 0.70
 # ---------------------------------------------------------------------------
 # Training hyper-parameters
 # ---------------------------------------------------------------------------
-BATCH_SIZE       = 32
+BATCH_SIZE       = 8     # dropped from 32 -- v2 dataset averages ~15 images/known-class,
+                          # too small for meaningful gradient batches at 32
 VALIDATION_SPLIT = 0.20   # 20 % of each class held out for validation
 
 # Phase 1 — train only the new classification head (backbone frozen)
@@ -82,19 +98,48 @@ BG_DIFF_THRESHOLD = 30          # per-pixel abs-difference threshold for foregro
 
 # ---------------------------------------------------------------------------
 # Dataset preparation targets (used by prepare_dataset.py)
+#
+# v2 note: the C3PI *Reference* set (this dataset release) ships only 2 real
+# photos per medication (RxNav + NLM angle), so no single medication reaches
+# more than 20 images -- IMAGES_PER_KNOWN_CLASS is set to take everything
+# available per class rather than a large target. IMAGES_PER_UNKNOWN_CLASS
+# was cut from 400 to 120 to match: with ~16 images/known-class average,
+# keeping 400 "unknown" images would create a ~25:1 class imbalance instead
+# of the previous, much healthier ~2:1.
 # ---------------------------------------------------------------------------
-IMAGES_PER_KNOWN_CLASS   = 200   # images to copy per known class from the NIH dataset
-IMAGES_PER_UNKNOWN_CLASS = 400   # images to use for the "unknown" negative class
+IMAGES_PER_KNOWN_CLASS   = 20    # images to copy per known class (dataset max is ~20/class)
+IMAGES_PER_UNKNOWN_CLASS = 120   # images to use for the "unknown" negative class
 
-# NIH PIR metadata: shape + color combos used to assign each known class.
+# NIH/NLM C3PI metadata used to assign each known class.
+# Primary key is "rxcui" (RxNorm Concept Unique Identifier) -- the
+# authoritative same-drug-product ID -- since shape/color alone cannot
+# reliably identify a *specific* medication (many different drugs share the
+# same shape+color). shape/color/name are kept for documentation and as a
+# human-readable cross-check; prepare_dataset.py matches on rxcui.
 # Keys must match CLASS_LABELS (excluding "unknown").
-# Values are lists so multiple synonyms in the metadata are accepted.
 CLASS_SHAPE_COLOR = {
-    # "RED, WHITE" (two-tone) is included alongside pure "RED" because the
-    # real NIH/NLM dataset has very few pure-red capsules (~18 records) but
-    # many more red/white two-tone capsules (~15 more) -- broadening the
-    # match keeps capsule_red from being starved of training images.
-    "capsule_red": {"shape": ["CAPSULE"],       "color": ["RED", "MAROON", "SCARLET", "RED, WHITE"]},
-    "oval_orange": {"shape": ["OVAL"],           "color": ["ORANGE", "PEACH"]},
-    "round_white": {"shape": ["ROUND", "CIRCLE"], "color": ["WHITE"]},
+    "indomethacin_25mg": {
+        "rxcui": ["197817"], "shape": ["CAPSULE"], "color": ["GREEN"],
+        "name": "Indomethacin 25 MG Oral Capsule",
+    },
+    "amlodipine_5mg": {
+        "rxcui": ["197361"], "shape": ["OCTAGON"], "color": ["WHITE"],
+        "name": "Amlodipine 5 MG Oral Tablet",
+    },
+    "hydrochlorothiazide_50mg": {
+        "rxcui": ["197770"], "shape": ["ROUND"], "color": ["ORANGE"],
+        "name": "Hydrochlorothiazide 50 MG Oral Tablet",
+    },
+    "pantoprazole_40mg": {
+        "rxcui": ["314200"], "shape": ["OVAL"], "color": ["YELLOW"],
+        "name": "pantoprazole 40 MG Delayed Release Oral Tablet",
+    },
+    "naproxen_500mg": {
+        "rxcui": ["198014"], "shape": ["OVAL"], "color": ["RED"],
+        "name": "Naproxen 500 MG Oral Tablet",
+    },
+    "clopidogrel_75mg": {
+        "rxcui": ["309362"], "shape": ["OVAL"], "color": ["PINK"],
+        "name": "clopidogrel 75 MG Oral Tablet",
+    },
 }

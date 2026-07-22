@@ -327,6 +327,7 @@ _META_ID_COLS    = ["pillid", "pill_id", "id", "ndc", "ndc11", "splndc"]
 _META_SHAPE_COLS = ["shape", "splshape_text", "pill_shape", "splshape"]
 _META_COLOR_COLS = ["color", "splcolor_text", "pill_color", "splcolor"]
 _META_IMG_COLS   = ["imageid", "image_id", "filename", "file_name", "image"]
+_META_RXCUI_COLS = ["rxcui", "rx_cui", "rxnorm_cui"]
 
 
 def _find_column(columns: list, candidates: list) -> Optional[str]:
@@ -340,14 +341,17 @@ def _find_column(columns: list, candidates: list) -> Optional[str]:
 
 def parse_metadata(meta_path: str) -> dict:
     """
-    Parse the NIH PIR metadata CSV.
+    Parse the NIH PIR / C3PI metadata CSV.
 
     Returns
     -------
     dict mapping image-stem (uppercase, no extension) →
-        {"pill_id": str, "shape": str, "color": str}
+        {"pill_id": str, "rxcui": str, "shape": str, "color": str}
 
     Handles common column-name variations across different dataset releases.
+    "rxcui" (RxNorm Concept Unique Identifier, when present) is the
+    authoritative same-drug-product ID, used to match specific medications
+    (see CLASS_SHAPE_COLOR in config.py) rather than just shape/color.
     """
     import csv
 
@@ -359,6 +363,7 @@ def parse_metadata(meta_path: str) -> dict:
         shape_col = _find_column(cols, _META_SHAPE_COLS)
         color_col = _find_column(cols, _META_COLOR_COLS)
         img_col   = _find_column(cols, _META_IMG_COLS)
+        rxcui_col = _find_column(cols, _META_RXCUI_COLS)
 
         if not id_col:
             raise ValueError(
@@ -371,23 +376,78 @@ def parse_metadata(meta_path: str) -> dict:
             pill_id = row[id_col].strip().upper()
             shape   = row[shape_col].strip().upper() if shape_col else ""
             color   = row[color_col].strip().upper() if color_col else ""
+            rxcui   = row[rxcui_col].strip() if rxcui_col else ""
             img_key = (row[img_col].strip() if img_col else pill_id).upper()
             # Strip extension if present
             img_stem = Path(img_key).stem.upper()
-            records[img_stem] = {"pill_id": pill_id, "shape": shape, "color": color}
+            records[img_stem] = {
+                "pill_id": pill_id, "rxcui": rxcui, "shape": shape, "color": color,
+            }
 
     return records
 
 
-def _assign_class(shape: str, color: str) -> Optional[str]:
+def _build_rxcui_to_class() -> dict:
     """
-    Map a pill's shape+color strings (already uppercased) to a class name.
-    Returns None if no known class matches (will become 'unknown').
+    Build a { rxcui (str) : class_name } lookup from CLASS_SHAPE_COLOR.
+
+    rxcui is the authoritative same-drug-product ID (RxNorm Concept Unique
+    Identifier) and is used as the primary match key for specific-medication
+    classes. Falls back to nothing if a class entry has no "rxcui" list
+    (e.g. older shape/color-only configs) -- such classes simply never match
+    via this path and everything lands in "unknown".
     """
+    mapping: dict = {}
     for cls, criteria in CLASS_SHAPE_COLOR.items():
-        if shape in criteria["shape"] and color in criteria["color"]:
+        for rxcui in criteria.get("rxcui", []):
+            mapping[str(rxcui).strip()] = cls
+    return mapping
+
+
+_RXCUI_TO_CLASS = _build_rxcui_to_class()
+
+
+def _assign_class(rxcui: str, shape: str, color: str) -> Optional[str]:
+    """
+    Map a pill's metadata to a class name.
+
+    Primary match: exact rxcui membership in CLASS_SHAPE_COLOR (identifies a
+    *specific* medication, not just a shape/color category -- many unrelated
+    drugs share the same shape+color, so shape/color alone cannot
+    disambiguate them).
+
+    Fallback: legacy shape+color matching, only used for class entries that
+    don't define an "rxcui" list at all (keeps old-style configs working).
+    Returns None if nothing matches (the image becomes 'unknown').
+    """
+    cls = _RXCUI_TO_CLASS.get(str(rxcui).strip())
+    if cls is not None:
+        return cls
+
+    for cls, criteria in CLASS_SHAPE_COLOR.items():
+        if criteria.get("rxcui"):
+            continue  # this class is rxcui-matched only; already checked above
+        if shape in criteria.get("shape", []) and color in criteria.get("color", []):
             return cls
     return None
+
+
+def _looks_like_a_known_class(shape: str, color: str) -> bool:
+    """
+    True if (shape, color) matches any known class's shape/color signature,
+    even though rxcui didn't match (i.e. it's a *different* medication that
+    just happens to look the same).
+
+    Used to keep such images out of the "unknown" negative class: including
+    a pink oval pill in "unknown" while clopidogrel_75mg (also a pink oval)
+    is a known class gives the model contradictory training signal for that
+    visual signature, dragging down accuracy on the real class rather than
+    teaching a clean decision boundary.
+    """
+    for criteria in CLASS_SHAPE_COLOR.values():
+        if shape in criteria.get("shape", []) and color in criteria.get("color", []):
+            return True
+    return False
 
 
 def collect_image_paths(raw_dir: str) -> dict:
@@ -441,12 +501,29 @@ def setup_from_raw(raw_dir: str, data_dir: str = DATA_DIR) -> None:
 
     # Sort images into class buckets
     buckets: dict = {cls: [] for cls in CLASS_LABELS}
+    excluded_lookalikes = 0
     for stem, img_path in all_images.items():
         record = meta.get(stem, {})
+        rxcui  = record.get("rxcui", "")
         shape  = record.get("shape", "")
         color  = record.get("color", "")
-        cls    = _assign_class(shape, color) or UNKNOWN_LABEL
+        cls    = _assign_class(rxcui, shape, color)
+        if cls is None:
+            # Not one of our known medications -- but if it shares a known
+            # class's shape+color, it would poison "unknown" with a visual
+            # near-duplicate of a real class. Drop it entirely rather than
+            # let it teach the model to be unsure about that signature.
+            if _looks_like_a_known_class(shape, color):
+                excluded_lookalikes += 1
+                continue
+            cls = UNKNOWN_LABEL
         buckets[cls].append(img_path)
+
+    if excluded_lookalikes:
+        print(
+            f"  Excluded {excluded_lookalikes} image(s) from 'unknown': same "
+            "shape+color as a known class but a different medication."
+        )
 
     # Shuffle, limit, and copy
     random.seed(RANDOM_SEED)

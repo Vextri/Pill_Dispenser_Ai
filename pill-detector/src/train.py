@@ -221,6 +221,21 @@ def make_datasets(data_dir: str = DATA_DIR):
     )
 
     # Augmentation layers (applied only during training)
+    #
+    # A more aggressive augmentation stack (full ±180° rotation, ±40%
+    # brightness, horizontal+vertical flip, ±25% zoom, slight hue shift) was
+    # tried here to artificially expand the effective per-class training set
+    # (this dataset is capped at 13-20 real images/class -- see
+    # prepare_dataset.py / config.py notes). It was reverted: validation
+    # accuracy looked slightly better (88.1% vs 85.7%) but full-dataset
+    # accuracy -- the more reliable check given the validation split is only
+    # 42 images -- dropped sharply (81.8% -> 61.7%), with some classes (e.g.
+    # hydrochlorothiazide_50mg) collapsing to genuine confusion, not just
+    # under-confidence. With only 13-20 base images/class, that much
+    # augmentation variance needs far more epochs/data than this dataset can
+    # supply to converge on the harder distribution without sacrificing
+    # accuracy on clean, unaugmented images -- which is what real inference
+    # sees. These are the settings that produced the best verified result.
     augment = tf.keras.Sequential([
         layers.RandomRotation(factor=0.055),                   # ±20°
         layers.RandomBrightness(factor=0.30,

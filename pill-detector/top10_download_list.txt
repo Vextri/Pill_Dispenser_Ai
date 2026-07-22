@@ -1,0 +1,194 @@
+=== PillProjectDisc76  (20 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSOO3_MD3E360I74KCIT!E9_74LZ58V.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSQSN-T_74YFKH_D7WVXV4!QF37B8R4.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSE23L4Y814Z41M3HZMT0PEWLF_D211.CR2
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CR_OBJWZYNDDEG0N178ABADHJ84KIDC.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CS8WU26SE4PIN!0V6A2LCVRO2UYO4X-.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSLB369ZM_MPX1SU563SCOTBA2JHVQP.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CS0267OVBR3DMOD0-G8I64AWNBRBQQX.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSE6WKP62L8M!M7!UWKC2F2-C_24TXF.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CS6GBM92HCX01NPMQYAU3KH79W0!AQ8.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSFQUY20W9CDDIB4OQGQRMHJU3MUVMB.CR2
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CS6XCOGA-O73VBJC87HJVLCG0UAB0B9.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CS-7Y405-YKJ7XK97PK7LYZOQAV7AC1.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CS5FRJOGXTZ77MFTATIB_SC79!AA840.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSKW1F9J_ZW6U3DYWECB5CH3OAFXS5.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSISTLITPC3Q4MRZYQ24UU5SPI3F2NE.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSDVV5IY_IW_8IJRDYNSHOQCXTI32BF.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSONRLBGZ_ANY99YG1STFBEXW3E60BS.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSCWTGBTUPZMV-1X1X8A-NFY_MLCQ-V.CR2
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CSLDYNGH-71KQQFJL6OQM2_BKV8_SK7.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc76/images/CRXPUUO23BJW-R2PEZER6W!B-3W3SKT.JPG
+
+=== PillProjectDisc100  (20 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/QYT!IEXFX2L1YT94UNY!A-B6HLRZ7!.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/R9-SQWZJZT!M8H!T5DS0_NGVGUTEO6.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RHZXVMKXI22BH5I9MBK!TM9LDBNU1G.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/ROO04ZAK!A2H4TB9URLC8F891IF2K5.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/R6AKPFIZ_B7G233IRL8Y9GZEVUDWAS.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RDUVN62G029EWDW59NMO080H6CYFKT.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RAHBAGOSILJSB_4RXW32RHQT4BBJJA.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RDR2JKB0F0ZS6GW1E007BULKAV9SSO.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/R3LXFL0YII9ZXGDX-RIJOS!XCX!2LL.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/ROKFC2LXY1Q6L2B-U5B729_QDT3_YX.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/R3ZEIOB!GWQ0BMPEY2PTV8S8AXHN8J.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RO1!IFXXD7V98IX47IKJKU88U656AD.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RL285IGOLIBEJHH2NMQ6WRHROTEIZ.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/REVWZ--AR8H5IEOAQAB4YB62Y3H_L0.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/QZX!ASD7AACLL!76OQQSU7T30B5Y8J.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RGSYTP8T6WJ4RG_I74PMS0!F!115J4.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/QVT5LUT215P4_4S2!3OCS3WB_R4X05.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/R45FTA04D3847M!NYB-15PCU9AS48G.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/RJ9TF1G7RQ4QAP_P8RUT8ZC2R5BM1J.CR2
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc100/images/QT!WC7DT8QI4CWOTMYQEUYKBAW1WQT.JPG
+
+=== PillProjectDisc21  (18 target files) ===
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B52EK4X-3T94YF1GOXVWZOB2LUP-PEI.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5HBFZX9S5QFOTM_TUHUOL_9E_GQTE_.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5BZQDA5S8_!TRGLM8SHG2711!ZCYTQ.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B4_R4SP05K3OEXB8SA6SVD-!H3TA7DJ.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5SV7FKNH80O3N4A93400D1ZZ4C4ROM.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5HSC683W3NE8CV8M910GL4IG-J3N_5.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B53D_5AJN-T8YA4RMMQC0E494GTW6L-.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B4TD96GYSW3KFOXU_OJDFI!M96VD_E-.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5J283S9!9AS_WR392JL2Z2AH250THM.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5P!5OEA7FQROL4NZBFQETLJ45F5UOI.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B4X!Z5_0BIZ!Z59CMISUYHQ5-AWU9H8.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B50G_X83TD5D-MOHW1U2KC0VRLE4POZ.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B51NBK7Z!3RVV97L4HMSENWLPC_ZGTG.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5!KXB0Y2WJZG05D-JIM_I6WA2-KP6F.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B4SMK4TXZ6J4VNZ5UDKJUINM4O6OUID.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5TXYXT5X!BQPO6SBDH26-0N55!!P1L.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5BNW3M_LX40RUI_MUE47CEWCE4YRE8.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc21/images/B5KTKB0M1!12-6UY_BWE864X_F1V3NO.PNG
+
+=== PillProjectDisc12  (17 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8T_-28PAONPJYKZXFPRRDDNJ3-HNS1.JPG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8STDVNR5E5051XSQSG!BP!RJ-X!8X!.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8VEBH2D5LP8B65THXAGUU0KMQ3!GUF.CR2
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8YJCXY6H7X-VEMOGIIPP069118_SB_.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/94UC9VJ3Q798XGH9!YFQNH73CU2ND1.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8U3PQA-C!LTADG-8JN1XHKT-AUG-IO.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8Z!HNE6VTJM6R2NNIM2TRBKK4UTA28.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8DDHYCG0O_9PDWGF3BSHRJWMK6LNXD.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/98W96Q7!0VCQUN8_6Z5NJ-7YT!JE!J.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8MZGV6G_RLS3LZMY7UQTB0LH_5NEPT.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8TAKBZNOIJVG0BUS7V7RUCPKH45FP_.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8XTZ_ELP4MPG8Y-3CLXNPXO5H9WTXV.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8HEA6OVLJEY6B92UWSCU1FC8K6Q9I8.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8IYB8097NETTT8P596EB8E9GE!JMS!.CR2
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/94!WS8R3MFXICZTLGCGUW_QNXK4XLK.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/8HQSP5S6IJ5-KH2A6XQWOQ8_MSV90J.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc12/images/9ACO!NPM2RAFEK7QHH17NTVKWWZL0F.PNG
+
+=== PillProjectDisc84  (17 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ8LYNQ-LKVUXXEDXSZ8LVBG22C3N9C.JPG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZAFNEUKKSR4ZLHPBPOYX56I1P0VHAT.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ3QPTRWWW_LZID6A9F7FXTV8QPGQAO.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ6264J3DR!UGBA586QB5V5V!H!RUNI.CR2
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZGZPKXGEF-GICPU6W3GYUN987J3IO_.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ7YP4W1X59J04ABFDPK9YXK-S6IQE9.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZV7QKX0S45_2!5_!VDBDWJ9_F_RU_C.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZR8AIK6R6TKLUR7ST58QLF2X8WUYA4.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZELK__-JVQRTM-OHZGJ6SNQY9OPQN5.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ93K0ROQENR6XV_4R-R9SSR1BIHP6A.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZANYK0URD3LVA_DIYKSZENE1GAWA57.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ4KNT2DRI!_G_V_I!!GF65T3880A68.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZUT4--LL6Z22T6_UN9H5!C3DKDFBJG.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZKXZNT3MKD1PN2J5T_GD!U4BFDNO6V.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZSAQ!JXLRNBB96RR9VL7AXHHYTYXP6.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZ12WZOVXPB6!C2Y43T53B_9F8_LAE8.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc84/images/CZMWIFA4K!96YLUXJHXFH!1UXIPSVOT.PNG
+
+=== PillProjectDisc11  (17 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7KX8WGB4QEV9AKUF3ANB0R1QU4MLJT.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/8BFOZSQF1R7Z6HGTL9M3R9J9X3WUJY.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/89AE9_SDSP7A!E4II-IXDTTN_I61LW.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/81BFG4JFAFEOSY4UXE7F8OKVMT3CWO.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/8-MDNA9QMFM02G381W7BCV7W8DZ-QU.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/89RWGVZDYCUUGDGE3C-HE4P-6_XEH0.CR2
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7YD2M9FH0YI_VRF_DT7IPYT_K7P-ZQ.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7KMOMMT0_S66M9UIOU317M!O2KISG8.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/89!MAV0IBNYV15DC7WA-5SVUEEGQNB.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/8C3OADQGKWDNCO!WOE6ZXO964H5PGI.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/8A975OZ3!2XZ5ZIEA2HD_1M17TUQIF.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7W29ZEKGDQ8OJKHAMS!69SZ!SE4A2T.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7O9LY7R97!3NY2!W!85TH_9LB6G6W.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7T6JNPKJJRW892CFTI5PTCZA0RKFIW.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/8BCH08O8_87TWJIUHZ4OLYEHH5KBWJ.WMV
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/8209KQ78XXQ3A4TT7KB55TEY2V4GKH.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc11/images/7_UT24RAI57CXOK_C054S64H8ZIP0D.PNG
+
+=== PillProjectDisc10  (17 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6KZTYRF-8T3-T0YW55-Z12VRUAHC4K.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/7!9DVYKKA!VQ7ENUOT8KVTPTPAU11Y.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6WOBYZ7R1O0F1K4!YECIFVC0DNP2DQ.CR2
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6OJOKNHEYMY7QXVS_6-ZPVDY068SHJ.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/782NLWJKD859HLZFY2-1!!77XA0Y8.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6NDFQCJB0WBV7HGLFCFKJGYGF0IHFH.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6MBF88872OTKN19TLJH!0QLNOED708.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6R55YN3L0OOT3RFCFHZNUMSETXTC22.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6MN99VY2IAUCLJKPCED_JG-ZAGUAPO.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6Q7R6AB2OGVK4EETY9YUWR1_VNKY6J.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/72F91WF0LY!VQ2RSNP1S-DFCMDX9RM.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/7EZDF_MR1725597WL-1W_AXV6MTIXI.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6YR_LM9WC5IOHVJTSLW9_PQZ5RIPP.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6IO899ILE7OBWAZW!IDLT1XPXUF6H0.WMV
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/77WW0193546882SM!1985I0LX097OL.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/74OGXT365K!VTH5XOJULZA0X4C8-3X.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc10/images/6QFBQ9R!YAF8PAAU2VHTS2JI8R97ZQ.PNG
+
+=== PillProjectDisc14  (16 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!V1K2QZ13!O9TO39CMLP8DTF2MIMJQ.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!VULIWZFIP8HO18IG9P!XTC2AUYBCV.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!9NODRBQAUD7VPU2151QLQQPZ0RXGG.PNG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!Y0K!XMFB2X_O5ZWH3BBKL7-UKM8YS.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!C8V1IC7R40GFNP8D6UZ6U52MMYOUZ.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!Z57VBT_1ONAHFA4P!PZ263IGRPKHO.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!LRNAL1OCB08KJQ6OP!C46D6_Y9UQK.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B-0N_S6OCTF1TXDL8IMA2YRA_S09J-S.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!6W-YZ8!286U_70RSEYUC-85BKX-3B.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!JURZGAPVQQE_OE66K112SMXMTPOFK.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!7G5OHT38U3-ET_D04IBSR-S!FF_A5.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!SM61RV7D1PYS!L5VB3RI5C!BL3OTE.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B--H1P!988LXFJY7SIH86IKI_37CB38.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!Y2HDXD0WQ1R70AF7MNKW4BV5VE2GS.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!H683H-847DEY2VY!PCO9MAC365HWF.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc14/images/B!9HCS!ZGIWZCJUEFL3EARJQOMZKVNT.CR2
+
+=== PillProjectDisc57  (16 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CA88EM8JHKNQOF4Y-A8ASUIOI8J1V!G.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CA67!XV868PUF17W4W07-C8AIWJ7XM7.PNG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAX!01A1L0S8-S9BU0OLFJ2H4GFPNA9.JPG
+[hydrochlorothiazide_50mg  ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CA6KM0M6QBQT18-5VXY2A7FV-YY93B6.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CABD8HI_9GGKZSSRLAWYRMMRZB0O0AK.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAT4FFI8H9DFIG0971T03IYS3APV0NN.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAICSHYOI_YC16FADFSFGJP-7Z_4MO5.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAAP8XS4_5P_CMI614QMD7ZICJQYPJ3.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAOZJHEYI05T8UR8HGL5OU254QNAUEJ.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAQD0IPFMNLAG9!P_KIHR0X1QZO6!A_.PNG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAJY530-_MHQ7E1OEL3Z53F59RTTGBQ.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CALX88-1VD0DDKI8UDGTFYZ4ZL7OQLV.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAHB3K3IW2G-66S0DC6GVXM5F2E1O1B.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CA85RT8XKZ_E5VHCGHCNNIFS764Y49O.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CA6GKUP00RD2T8_S!V7DEK5ELE9_-2Y.JPG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc57/images/CAV62EQH_0QKGPSFOBGVBS8LIZJ!Y_U.JPG
+
+=== PillProjectDisc107  (16 target files) ===
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/X7T!ML99KEDL4QHDC-7HRQ4O_NPGJF.JPG
+[amlodipine_5mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XBT7EVLSY875TWWE-66CSNVGAIOCA.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XQWHYSPQJ597QWL-G4AR_CZGL4PF9J.PNG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XNKA7CUYWXFRY-0AAW2LFOZ01ZSS1T.CR2
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XD4ETI70WOH2O4VF580OLIBJ4S63!K.JPG
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XNF1YCW!ANUHIN32I9X20T7NXMD2KN.WMV
+[clopidogrel_75mg          ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XR7!B4PBZDIL4YAUWI3LGJ_50J2X2L.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/Y!IQO3SRGFUCOONY30T7HCY-D61PI6.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/X57__CRF8OFCG4CPOSPD!9ELRSZN_Z.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/Y1T6IK-2B3EFV2WX-5QDX-TYHD2JOW.PNG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XKES8-4CJ_ZK2LXD3FQ7HDBARH5HJ9.JPG
+[indomethacin_25mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/Y-FHJ9QDQ7OD_5VU!EG7Z!EVD4TYPL.JPG
+[naproxen_500mg            ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XM3KO3BXLA2YF6T24B!SCJ!UJSSSB!.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XNWOL09RR78H39P3SOQK-QHNFOLE!Y.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/XGYEF7RWKVLQOF06F7NHQ_CW473DFT.PNG
+[pantoprazole_40mg         ] https://data.lhncbc.nlm.nih.gov/public/Pills/PillProjectDisc107/images/Y-CMNPNB9KQYWL5!XO_S7X90TFSBOK.JPG
+
