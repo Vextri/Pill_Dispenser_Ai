@@ -42,6 +42,7 @@ CLASS_LABELS  = [
     "pantoprazole_40mg",
     "naproxen_500mg",
     "clopidogrel_75mg",
+    "tylenol_acetaminophen",
     "unknown",
 ]
 NUM_CLASSES   = len(CLASS_LABELS)

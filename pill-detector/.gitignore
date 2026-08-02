@@ -19,11 +19,13 @@ data/**/*.PNG
 
 # ── Raw downloaded dataset ───────────────────────────────────────────────────
 raw/
+rximage/
 
 # ── Trained models ───────────────────────────────────────────────────────────
-models/*.h5
-models/*.tflite
-models/*.pb
+models/**/*.h5
+models/**/*.tflite
+models/**/*.pb
+models/**/*.keras
 
 # ── SQLite prediction log ────────────────────────────────────────────────────
 predictions.db
