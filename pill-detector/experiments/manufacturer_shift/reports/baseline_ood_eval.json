@@ -1,0 +1,42 @@
+{
+  "model": "models\\v3_baseline.tflite",
+  "data_dir": "experiments\\manufacturer_shift\\ood_eval",
+  "include_unknown": false,
+  "overall": {
+    "correct": 25.0,
+    "total": 31.0,
+    "accuracy": 0.8064516129032258
+  },
+  "per_class": {
+    "amlodipine_5mg": {
+      "correct": 5.0,
+      "total": 5.0,
+      "accuracy": 1.0
+    },
+    "clopidogrel_75mg": {
+      "correct": 2.0,
+      "total": 3.0,
+      "accuracy": 0.6666666666666666
+    },
+    "hydrochlorothiazide_50mg": {
+      "correct": 3.0,
+      "total": 5.0,
+      "accuracy": 0.6
+    },
+    "indomethacin_25mg": {
+      "correct": 5.0,
+      "total": 5.0,
+      "accuracy": 1.0
+    },
+    "naproxen_500mg": {
+      "correct": 4.0,
+      "total": 6.0,
+      "accuracy": 0.6666666666666666
+    },
+    "pantoprazole_40mg": {
+      "correct": 6.0,
+      "total": 7.0,
+      "accuracy": 0.8571428571428571
+    }
+  }
+}

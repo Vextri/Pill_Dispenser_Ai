@@ -1,0 +1,51 @@
+{
+  "source_data": "data",
+  "output_root": "experiments\\manufacturer_shift",
+  "holdout_discs": [
+    "11",
+    "57"
+  ],
+  "summary": {
+    "indomethacin_25mg": {
+      "baseline_train": 32,
+      "ood_eval": 5,
+      "improved_train": 37
+    },
+    "amlodipine_5mg": {
+      "baseline_train": 15,
+      "ood_eval": 5,
+      "improved_train": 20
+    },
+    "hydrochlorothiazide_50mg": {
+      "baseline_train": 24,
+      "ood_eval": 5,
+      "improved_train": 29
+    },
+    "pantoprazole_40mg": {
+      "baseline_train": 24,
+      "ood_eval": 7,
+      "improved_train": 31
+    },
+    "naproxen_500mg": {
+      "baseline_train": 16,
+      "ood_eval": 6,
+      "improved_train": 22
+    },
+    "clopidogrel_75mg": {
+      "baseline_train": 18,
+      "ood_eval": 3,
+      "improved_train": 21
+    },
+    "tylenol_acetaminophen": {
+      "baseline_train": 0,
+      "ood_eval": 0,
+      "improved_train": 0,
+      "missing_class_dir": 1
+    },
+    "unknown": {
+      "baseline_train": 240,
+      "ood_eval": 0,
+      "improved_train": 240
+    }
+  }
+}

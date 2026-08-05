@@ -131,6 +131,109 @@ assign images to the correct class folders.
 python src/prepare_dataset.py --instructions
 ```
 
+### Option C — Online-only manufacturer-shift experiment (no manual photos)
+
+Use only public C3PI URLs and treat C3PI `Disc` groups as manufacturer/domain proxies.
+
+1. Build JSON manifest from the tracked URL list:
+
+```bash
+python build_top10_manifest.py
+```
+
+2. Download consumer-grade images into class folders:
+
+```bash
+python download_consumer_grade.py --manifest top10_target_urls.json
+```
+
+This also writes `download_consumer_grade_index.csv` for traceability.
+
+3. Create experiment splits (example holdout discs `11` and `57`):
+
+```bash
+python src/make_manufacturer_shift_splits.py --holdout-discs 11 57 --overwrite
+```
+
+Generated folders:
+- `experiments/manufacturer_shift/baseline_train`
+- `experiments/manufacturer_shift/ood_eval`
+- `experiments/manufacturer_shift/improved_train`
+
+4. Train baseline model (without holdout-disc images):
+
+```bash
+python src/train.py \
+   --data-dir experiments/manufacturer_shift/baseline_train \
+   --keras-out models/v3_baseline.keras \
+   --tflite-out models/v3_baseline.tflite
+```
+
+5. Train improved model (with holdout-disc images included):
+
+```bash
+python src/train.py \
+   --data-dir experiments/manufacturer_shift/improved_train \
+   --keras-out models/v3_improved.keras \
+   --tflite-out models/v3_improved.tflite
+```
+
+6. Evaluate both on the same unseen-manufacturer split:
+
+```bash
+python src/evaluate_dataset.py --data-dir experiments/manufacturer_shift/ood_eval --model models/v3_baseline.tflite
+python src/evaluate_dataset.py --data-dir experiments/manufacturer_shift/ood_eval --model models/v3_improved.tflite
+```
+
+This gives the exact reportable story: baseline drops on unseen manufacturer, then improves after adding that manufacturer domain.
+
+One-command alternative (runs steps 1-6 and prints a baseline vs improved OOD comparison table):
+
+```bash
+python run_manufacturer_shift_experiment.py --holdout-discs 11 57 --overwrite-splits
+```
+
+7. Run a paired statistical comparison on the same OOD images:
+
+```bash
+python src/compare_models_on_dataset.py \
+   --data-dir experiments/manufacturer_shift/ood_eval \
+   --model-a models/v3_baseline.tflite \
+   --model-b models/v3_improved.tflite \
+   --name-a baseline --name-b improved \
+   --bootstrap-iters 10000 \
+   --json-out experiments/manufacturer_shift/reports/paired_compare_ood.json \
+   --csv-out experiments/manufacturer_shift/reports/paired_predictions_ood.csv
+```
+
+This adds paired-image evidence (discordant pairs + exact McNemar p-value) and
+a bootstrap 95% CI for accuracy delta.
+
+8. Build visual case-study boards (seen vs unseen manufacturer images):
+
+```bash
+python src/build_case_study_boards.py
+```
+
+Outputs include:
+- `experiments/manufacturer_shift/reports/image_comparisons/*_seen_vs_unseen_explained.png`
+- `experiments/manufacturer_shift/reports/image_comparisons/ALL_CLASSES_seen_vs_unseen_explained_gallery.png`
+
+9. Run a communication-focused case study that keeps a strong known-image
+   baseline while constructing a harder unknown-manufacturer stress set:
+
+```bash
+python src/run_case_study_hard_unknown.py
+```
+
+Outputs include:
+- `experiments/manufacturer_shift/case_study/reports/known_vs_hard_unknown_case_study.json`
+- `experiments/manufacturer_shift/case_study/reports/known_vs_hard_unknown_case_study.md`
+
+This view is intentionally harder on unknown images (selected by lowest
+baseline true-class confidence) and is designed for clear storytelling.
+Use the full OOD report for unbiased headline metrics.
+
 ---
 
 ## Training

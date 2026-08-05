@@ -1,0 +1,571 @@
+{
+  "data_dir": "experiments/manufacturer_shift/ood_eval",
+  "include_unknown": false,
+  "models": {
+    "a": {
+      "name": "baseline",
+      "path": "models/v3_baseline.tflite"
+    },
+    "b": {
+      "name": "improved",
+      "path": "models/v3_improved.tflite"
+    }
+  },
+  "overall": {
+    "baseline": {
+      "correct": 25.0,
+      "total": 31.0,
+      "accuracy": 0.8064516129032258
+    },
+    "improved": {
+      "correct": 27.0,
+      "total": 31.0,
+      "accuracy": 0.8709677419354839
+    },
+    "delta_accuracy": 0.06451612903225812,
+    "delta_accuracy_bootstrap": {
+      "mean_delta": 0.06481290608644485,
+      "ci95_low": -0.096774160861969,
+      "ci95_high": 0.22580641508102417
+    }
+  },
+  "mcnemar": {
+    "baseline_only_correct": 2.0,
+    "improved_only_correct": 4.0,
+    "exact_two_sided_pvalue": 0.6875
+  },
+  "per_class": {
+    "indomethacin_25mg": {
+      "baseline_correct": 5.0,
+      "baseline_total": 5.0,
+      "baseline_accuracy": 1.0,
+      "improved_correct": 5.0,
+      "improved_total": 5.0,
+      "improved_accuracy": 1.0,
+      "delta": 0.0
+    },
+    "amlodipine_5mg": {
+      "baseline_correct": 5.0,
+      "baseline_total": 5.0,
+      "baseline_accuracy": 1.0,
+      "improved_correct": 4.0,
+      "improved_total": 5.0,
+      "improved_accuracy": 0.8,
+      "delta": -0.19999999999999996
+    },
+    "hydrochlorothiazide_50mg": {
+      "baseline_correct": 3.0,
+      "baseline_total": 5.0,
+      "baseline_accuracy": 0.6,
+      "improved_correct": 5.0,
+      "improved_total": 5.0,
+      "improved_accuracy": 1.0,
+      "delta": 0.4
+    },
+    "pantoprazole_40mg": {
+      "baseline_correct": 6.0,
+      "baseline_total": 7.0,
+      "baseline_accuracy": 0.8571428571428571,
+      "improved_correct": 6.0,
+      "improved_total": 7.0,
+      "improved_accuracy": 0.8571428571428571,
+      "delta": 0.0
+    },
+    "naproxen_500mg": {
+      "baseline_correct": 4.0,
+      "baseline_total": 6.0,
+      "baseline_accuracy": 0.6666666666666666,
+      "improved_correct": 4.0,
+      "improved_total": 6.0,
+      "improved_accuracy": 0.6666666666666666,
+      "delta": 0.0
+    },
+    "clopidogrel_75mg": {
+      "baseline_correct": 2.0,
+      "baseline_total": 3.0,
+      "baseline_accuracy": 0.6666666666666666,
+      "improved_correct": 3.0,
+      "improved_total": 3.0,
+      "improved_accuracy": 1.0,
+      "delta": 0.33333333333333337
+    }
+  },
+  "confusion": {
+    "baseline": {
+      "indomethacin_25mg": {
+        "indomethacin_25mg": 5,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "amlodipine_5mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 5,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "hydrochlorothiazide_50mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 3,
+        "pantoprazole_40mg": 2,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "pantoprazole_40mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 6,
+        "naproxen_500mg": 1,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "naproxen_500mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 2,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 4,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "clopidogrel_75mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 1,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 2,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "tylenol_acetaminophen": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      }
+    },
+    "improved": {
+      "indomethacin_25mg": {
+        "indomethacin_25mg": 5,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "amlodipine_5mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 4,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 1,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "hydrochlorothiazide_50mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 5,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "pantoprazole_40mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 1,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 6,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "naproxen_500mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 2,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 4,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "clopidogrel_75mg": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 3,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "tylenol_acetaminophen": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "indomethacin_25mg": 0,
+        "amlodipine_5mg": 0,
+        "hydrochlorothiazide_50mg": 0,
+        "pantoprazole_40mg": 0,
+        "naproxen_500mg": 0,
+        "clopidogrel_75mg": 0,
+        "tylenol_acetaminophen": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "per_image": [
+    {
+      "true_class": "indomethacin_25mg",
+      "image": "experiments/manufacturer_shift/ood_eval/indomethacin_25mg/consumer_11_8A975OZ3!2XZ5ZIEA2HD_1M17TUQIF.PNG",
+      "baseline_pred": "indomethacin_25mg",
+      "baseline_conf": 0.9999650716781616,
+      "improved_pred": "indomethacin_25mg",
+      "improved_conf": 0.9977681636810303,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "indomethacin_25mg",
+      "image": "experiments/manufacturer_shift/ood_eval/indomethacin_25mg/consumer_57_CAAP8XS4_5P_CMI614QMD7ZICJQYPJ3.PNG",
+      "baseline_pred": "indomethacin_25mg",
+      "baseline_conf": 0.9998873472213745,
+      "improved_pred": "indomethacin_25mg",
+      "improved_conf": 0.9895099401473999,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "indomethacin_25mg",
+      "image": "experiments/manufacturer_shift/ood_eval/indomethacin_25mg/consumer_57_CABD8HI_9GGKZSSRLAWYRMMRZB0O0AK.JPG",
+      "baseline_pred": "indomethacin_25mg",
+      "baseline_conf": 0.9999992847442627,
+      "improved_pred": "indomethacin_25mg",
+      "improved_conf": 0.9997819066047668,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "indomethacin_25mg",
+      "image": "experiments/manufacturer_shift/ood_eval/indomethacin_25mg/consumer_57_CAICSHYOI_YC16FADFSFGJP-7Z_4MO5.PNG",
+      "baseline_pred": "indomethacin_25mg",
+      "baseline_conf": 0.9990488886833191,
+      "improved_pred": "indomethacin_25mg",
+      "improved_conf": 0.9636440277099609,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "indomethacin_25mg",
+      "image": "experiments/manufacturer_shift/ood_eval/indomethacin_25mg/consumer_57_CAT4FFI8H9DFIG0971T03IYS3APV0NN.PNG",
+      "baseline_pred": "indomethacin_25mg",
+      "baseline_conf": 0.9999713897705078,
+      "improved_pred": "indomethacin_25mg",
+      "improved_conf": 0.9952321648597717,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "amlodipine_5mg",
+      "image": "experiments/manufacturer_shift/ood_eval/amlodipine_5mg/consumer_11_7KX8WGB4QEV9AKUF3ANB0R1QU4MLJT.PNG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.9723044037818909,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.6398760080337524,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "amlodipine_5mg",
+      "image": "experiments/manufacturer_shift/ood_eval/amlodipine_5mg/consumer_11_8BFOZSQF1R7Z6HGTL9M3R9J9X3WUJY.PNG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.7629685997962952,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.9158791899681091,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "amlodipine_5mg",
+      "image": "experiments/manufacturer_shift/ood_eval/amlodipine_5mg/consumer_57_CA67!XV868PUF17W4W07-C8AIWJ7XM7.PNG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.6364955902099609,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.9440301060676575,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "amlodipine_5mg",
+      "image": "experiments/manufacturer_shift/ood_eval/amlodipine_5mg/consumer_57_CA88EM8JHKNQOF4Y-A8ASUIOI8J1V!G.PNG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.6929009556770325,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.965948760509491,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "amlodipine_5mg",
+      "image": "experiments/manufacturer_shift/ood_eval/amlodipine_5mg/consumer_57_CAX!01A1L0S8-S9BU0OLFJ2H4GFPNA9.JPG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.5765784978866577,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.40475893020629883,
+      "baseline_correct": true,
+      "improved_correct": false
+    },
+    {
+      "true_class": "hydrochlorothiazide_50mg",
+      "image": "experiments/manufacturer_shift/ood_eval/hydrochlorothiazide_50mg/consumer_11_7KMOMMT0_S66M9UIOU317M!O2KISG8.PNG",
+      "baseline_pred": "hydrochlorothiazide_50mg",
+      "baseline_conf": 0.9723931550979614,
+      "improved_pred": "hydrochlorothiazide_50mg",
+      "improved_conf": 0.910539448261261,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "hydrochlorothiazide_50mg",
+      "image": "experiments/manufacturer_shift/ood_eval/hydrochlorothiazide_50mg/consumer_11_7YD2M9FH0YI_VRF_DT7IPYT_K7P-ZQ.JPG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.6016519665718079,
+      "improved_pred": "hydrochlorothiazide_50mg",
+      "improved_conf": 0.8936140537261963,
+      "baseline_correct": false,
+      "improved_correct": true
+    },
+    {
+      "true_class": "hydrochlorothiazide_50mg",
+      "image": "experiments/manufacturer_shift/ood_eval/hydrochlorothiazide_50mg/consumer_11_89!MAV0IBNYV15DC7WA-5SVUEEGQNB.PNG",
+      "baseline_pred": "hydrochlorothiazide_50mg",
+      "baseline_conf": 0.6186572909355164,
+      "improved_pred": "hydrochlorothiazide_50mg",
+      "improved_conf": 0.3706732392311096,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "hydrochlorothiazide_50mg",
+      "image": "experiments/manufacturer_shift/ood_eval/hydrochlorothiazide_50mg/consumer_11_8C3OADQGKWDNCO!WOE6ZXO964H5PGI.JPG",
+      "baseline_pred": "hydrochlorothiazide_50mg",
+      "baseline_conf": 0.4499351978302002,
+      "improved_pred": "hydrochlorothiazide_50mg",
+      "improved_conf": 0.6597393751144409,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "hydrochlorothiazide_50mg",
+      "image": "experiments/manufacturer_shift/ood_eval/hydrochlorothiazide_50mg/consumer_57_CA6KM0M6QBQT18-5VXY2A7FV-YY93B6.JPG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.43488892912864685,
+      "improved_pred": "hydrochlorothiazide_50mg",
+      "improved_conf": 0.8585433959960938,
+      "baseline_correct": false,
+      "improved_correct": true
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_11_7_UT24RAI57CXOK_C054S64H8ZIP0D.PNG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.9357991218566895,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.9968593120574951,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_11_8209KQ78XXQ3A4TT7KB55TEY2V4GKH.PNG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.5546523928642273,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.9681321978569031,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_57_CA6GKUP00RD2T8_S!V7DEK5ELE9_-2Y.JPG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.9940059185028076,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.9983008503913879,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_57_CA85RT8XKZ_E5VHCGHCNNIFS764Y49O.PNG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.9910485744476318,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.9891605973243713,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_57_CAHB3K3IW2G-66S0DC6GVXM5F2E1O1B.JPG",
+      "baseline_pred": "naproxen_500mg",
+      "baseline_conf": 0.6647163033485413,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.8738694787025452,
+      "baseline_correct": false,
+      "improved_correct": true
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_57_CALX88-1VD0DDKI8UDGTFYZ4ZL7OQLV.PNG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.5139995813369751,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.28095680475234985,
+      "baseline_correct": true,
+      "improved_correct": false
+    },
+    {
+      "true_class": "pantoprazole_40mg",
+      "image": "experiments/manufacturer_shift/ood_eval/pantoprazole_40mg/consumer_57_CAV62EQH_0QKGPSFOBGVBS8LIZJ!Y_U.JPG",
+      "baseline_pred": "pantoprazole_40mg",
+      "baseline_conf": 0.9997269511222839,
+      "improved_pred": "pantoprazole_40mg",
+      "improved_conf": 0.9991427659988403,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "naproxen_500mg",
+      "image": "experiments/manufacturer_shift/ood_eval/naproxen_500mg/consumer_11_7O9LY7R97!3NY2!W!85TH_9LB6G6W.PNG",
+      "baseline_pred": "naproxen_500mg",
+      "baseline_conf": 0.926068902015686,
+      "improved_pred": "naproxen_500mg",
+      "improved_conf": 0.9698225259780884,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "naproxen_500mg",
+      "image": "experiments/manufacturer_shift/ood_eval/naproxen_500mg/consumer_11_7T6JNPKJJRW892CFTI5PTCZA0RKFIW.PNG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.4543134868144989,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.5928499698638916,
+      "baseline_correct": false,
+      "improved_correct": false
+    },
+    {
+      "true_class": "naproxen_500mg",
+      "image": "experiments/manufacturer_shift/ood_eval/naproxen_500mg/consumer_11_7W29ZEKGDQ8OJKHAMS!69SZ!SE4A2T.PNG",
+      "baseline_pred": "naproxen_500mg",
+      "baseline_conf": 0.9860824346542358,
+      "improved_pred": "naproxen_500mg",
+      "improved_conf": 0.9994103908538818,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "naproxen_500mg",
+      "image": "experiments/manufacturer_shift/ood_eval/naproxen_500mg/consumer_57_CAJY530-_MHQ7E1OEL3Z53F59RTTGBQ.PNG",
+      "baseline_pred": "amlodipine_5mg",
+      "baseline_conf": 0.5479700565338135,
+      "improved_pred": "amlodipine_5mg",
+      "improved_conf": 0.5978123545646667,
+      "baseline_correct": false,
+      "improved_correct": false
+    },
+    {
+      "true_class": "naproxen_500mg",
+      "image": "experiments/manufacturer_shift/ood_eval/naproxen_500mg/consumer_57_CAOZJHEYI05T8UR8HGL5OU254QNAUEJ.JPG",
+      "baseline_pred": "naproxen_500mg",
+      "baseline_conf": 0.9984204769134521,
+      "improved_pred": "naproxen_500mg",
+      "improved_conf": 0.8630107045173645,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "naproxen_500mg",
+      "image": "experiments/manufacturer_shift/ood_eval/naproxen_500mg/consumer_57_CAQD0IPFMNLAG9!P_KIHR0X1QZO6!A_.PNG",
+      "baseline_pred": "naproxen_500mg",
+      "baseline_conf": 0.4536653459072113,
+      "improved_pred": "naproxen_500mg",
+      "improved_conf": 0.37662312388420105,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "clopidogrel_75mg",
+      "image": "experiments/manufacturer_shift/ood_eval/clopidogrel_75mg/consumer_11_8-MDNA9QMFM02G381W7BCV7W8DZ-QU.JPG",
+      "baseline_pred": "hydrochlorothiazide_50mg",
+      "baseline_conf": 0.6312008500099182,
+      "improved_pred": "clopidogrel_75mg",
+      "improved_conf": 0.9414348602294922,
+      "baseline_correct": false,
+      "improved_correct": true
+    },
+    {
+      "true_class": "clopidogrel_75mg",
+      "image": "experiments/manufacturer_shift/ood_eval/clopidogrel_75mg/consumer_11_81BFG4JFAFEOSY4UXE7F8OKVMT3CWO.PNG",
+      "baseline_pred": "clopidogrel_75mg",
+      "baseline_conf": 0.7583577036857605,
+      "improved_pred": "clopidogrel_75mg",
+      "improved_conf": 0.8382468819618225,
+      "baseline_correct": true,
+      "improved_correct": true
+    },
+    {
+      "true_class": "clopidogrel_75mg",
+      "image": "experiments/manufacturer_shift/ood_eval/clopidogrel_75mg/consumer_11_89AE9_SDSP7A!E4II-IXDTTN_I61LW.PNG",
+      "baseline_pred": "clopidogrel_75mg",
+      "baseline_conf": 0.9100234508514404,
+      "improved_pred": "clopidogrel_75mg",
+      "improved_conf": 0.9079886078834534,
+      "baseline_correct": true,
+      "improved_correct": true
+    }
+  ]
+}

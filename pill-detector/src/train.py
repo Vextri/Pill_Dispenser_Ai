@@ -51,6 +51,7 @@ Why hybrid instead of one or the other?
 
 import os
 import sys
+import argparse
 
 import tensorflow as tf
 from tensorflow.keras import layers, Model
@@ -324,6 +325,7 @@ def fine_tune(
     base_model: tf.keras.Model,
     train_ds,
     val_ds,
+    keras_model_path: str = KERAS_MODEL_PATH,
 ) -> tf.keras.callbacks.History:
     """
     Phase 2: unfreeze the top FINE_TUNE_LAYERS backbone layers and continue
@@ -355,7 +357,7 @@ def fine_tune(
         metrics=["accuracy"],
     )
 
-    os.makedirs(MODELS_DIR, exist_ok=True)
+    os.makedirs(os.path.dirname(keras_model_path), exist_ok=True)
     callbacks = [
         EarlyStopping(
             monitor="val_accuracy",
@@ -364,7 +366,7 @@ def fine_tune(
             verbose=1,
         ),
         ModelCheckpoint(
-            filepath=KERAS_MODEL_PATH,
+            filepath=keras_model_path,
             monitor="val_accuracy",
             save_best_only=True,
             verbose=1,
@@ -393,15 +395,15 @@ def fine_tune(
 # 6.  Model export
 # ===========================================================================
 
-def save_keras_model(model: tf.keras.Model) -> None:
+def save_keras_model(model: tf.keras.Model, keras_model_path: str = KERAS_MODEL_PATH) -> None:
     """Save the full Keras model to KERAS_MODEL_PATH in native Keras format."""
-    os.makedirs(MODELS_DIR, exist_ok=True)
-    model.save(KERAS_MODEL_PATH)
-    size_mb = os.path.getsize(KERAS_MODEL_PATH) / 1e6
-    print(f"  Keras model  →  {KERAS_MODEL_PATH}  ({size_mb:.1f} MB)")
+    os.makedirs(os.path.dirname(keras_model_path), exist_ok=True)
+    model.save(keras_model_path)
+    size_mb = os.path.getsize(keras_model_path) / 1e6
+    print(f"  Keras model  →  {keras_model_path}  ({size_mb:.1f} MB)")
 
 
-def export_tflite(model: tf.keras.Model) -> None:
+def export_tflite(model: tf.keras.Model, tflite_model_path: str = TFLITE_MODEL_PATH) -> None:
     """
     Convert the Keras model to a quantized TFLite flatbuffer and save it.
 
@@ -422,31 +424,56 @@ def export_tflite(model: tf.keras.Model) -> None:
     converter.optimizations = [tf.lite.Optimize.DEFAULT]
     tflite_model = converter.convert()
 
-    os.makedirs(MODELS_DIR, exist_ok=True)
-    with open(TFLITE_MODEL_PATH, "wb") as fh:
+    os.makedirs(os.path.dirname(tflite_model_path), exist_ok=True)
+    with open(tflite_model_path, "wb") as fh:
         fh.write(tflite_model)
 
     size_mb = len(tflite_model) / 1e6
-    print(f"  TFLite model →  {TFLITE_MODEL_PATH}  ({size_mb:.1f} MB)")
+    print(f"  TFLite model →  {tflite_model_path}  ({size_mb:.1f} MB)")
 
 
 # ===========================================================================
 # 7.  Main entry point
 # ===========================================================================
 
+def _build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        description="Train/fine-tune the pill classifier and export Keras + TFLite models."
+    )
+    parser.add_argument(
+        "--data-dir",
+        default=DATA_DIR,
+        help=f"Class-folder dataset root (default: {DATA_DIR}).",
+    )
+    parser.add_argument(
+        "--keras-out",
+        default=KERAS_MODEL_PATH,
+        help=f"Output path for .keras model (default: {KERAS_MODEL_PATH}).",
+    )
+    parser.add_argument(
+        "--tflite-out",
+        default=TFLITE_MODEL_PATH,
+        help=f"Output path for .tflite model (default: {TFLITE_MODEL_PATH}).",
+    )
+    return parser
+
+
 def main() -> None:
+    args = _build_parser().parse_args()
+
     print("=" * 62)
     print("  Pill Classifier — Transfer Learning with MobileNetV3-Large")
     print("=" * 62)
     print(f"\nTensorFlow version: {tf.__version__}")
+    print(f"Training data dir: {args.data_dir}")
 
     # Step 1: validate data
     print("\n[1/5] Checking data directory …")
-    check_data_dir()
+    check_data_dir(args.data_dir)
 
     # Step 2: data pipeline
     print("\n[2/5] Building data pipeline \u2026")
-    train_ds, val_ds = make_datasets()
+    train_ds, val_ds = make_datasets(args.data_dir)
 
     # Step 3: build model
     print("\n[3/5] Building model \u2026")
@@ -456,12 +483,18 @@ def main() -> None:
     # Step 4: two-phase training
     print("\n[4/5] Training \u2026")
     train_head(model, train_ds, val_ds)
-    fine_tune(model, base_model, train_ds, val_ds)
+    fine_tune(
+        model,
+        base_model,
+        train_ds,
+        val_ds,
+        keras_model_path=args.keras_out,
+    )
 
     # Step 5: export
     print("\n[5/5] Saving models …")
-    save_keras_model(model)
-    export_tflite(model)
+    save_keras_model(model, keras_model_path=args.keras_out)
+    export_tflite(model, tflite_model_path=args.tflite_out)
 
     print("\n✔  Training complete!")
     print("   Test a single image :  python src/infer_image.py <path>")
